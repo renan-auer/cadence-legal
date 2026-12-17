@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cadence support and contact page.">
+  <title>Support · Cadence</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #FFFBF3;
+  --surface: #FFFFFF;
+  --muted: #FFF1DC;
+  --text: #241A10;
+  --secondary: #5E4F3E;
+  --tertiary: #7D6B55;
+  --accent: #C8400D;
+  --border: #F3E3CC;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15110C;
+    --surface: #1E1912;
+    --muted: #28211A;
+    --text: #FFF6E9;
+    --secondary: #CDBFA9;
+    --tertiary: #A3937C;
+    --accent: #FF8A3D;
+    --border: #2E261D;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 780px; margin: 0 auto; padding: 32px 24px 72px; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+.brand { font-weight: 800; font-size: 24px; letter-spacing: -0.04em; color: var(--text); text-decoration: none; }
+.brand span { color: var(--accent); }
+nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; }
+nav a { color: var(--tertiary); text-decoration: none; font-weight: 600; }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+main { padding-top: 44px; }
+.eyebrow { margin: 0 0 8px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0 0 12px; font-size: clamp(32px, 6vw, 44px); line-height: 1.1; letter-spacing: -0.04em; }
+h2 { margin: 36px 0 10px; font-size: 22px; line-height: 1.25; letter-spacing: -0.02em; }
+h3 { margin: 24px 0 8px; font-size: 17px; }
+p, li { color: var(--secondary); font-size: 16px; }
+p { margin: 0 0 14px; }
+ul { padding-left: 22px; margin: 0 0 16px; }
+li { margin: 6px 0; }
+a { color: var(--accent); }
+.lede { font-size: 19px; line-height: 1.55; color: var(--text); margin-bottom: 28px; }
+.meta { font-size: 13px; color: var(--tertiary); margin-bottom: 28px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 24px; margin: 24px 0; }
+.card.muted { background: var(--muted); }
+.card h2 { margin-top: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 24px 0; }
+.grid a.card { display: block; text-decoration: none; color: inherit; margin: 0; }
+.grid a.card:hover { border-color: var(--accent); }
+.grid h2 { font-size: 19px; margin-bottom: 4px; }
+.grid p { margin: 0; font-size: 14px; }
+footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--tertiary); font-size: 13px; }
+footer a { color: var(--tertiary); }
+code { background: var(--muted); border-radius: 6px; padding: 2px 6px; font-size: 14px; }
+@media (max-width: 520px) { .wrap { padding: 24px 18px 56px; } main { padding-top: 32px; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">Cadence<span>.</span></a>
+      <nav aria-label="Legal">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </header>
+    <main>
+      <p class="eyebrow">Help</p>
+      <h1>Support</h1>
+      <p class="meta">We’re here to help with Cadence.</p>
+      <p class="lede">Find quick answers below or email us directly. We aim to reply within a few business days.</p>
+
+      <div class="card">
+        <h2>Contact us</h2>
+        <p>Email: <a href="mailto:renan.auer@gmail.com">renan.auer@gmail.com</a></p>
+        <p>Please include the email or account type you use (guest, email, Google or Apple), the device/browser, and what happened so we can help faster.</p>
+      </div>
+
+      <h2>Frequently asked questions</h2>
+      <h3>How do I delete my account and data?</h3>
+      <p>Open Cadence → <strong>Profile</strong> → <strong>Delete account</strong>. This removes your Firebase Authentication user and your cloud learning data. If you cannot access the app, email us from the address associated with your account.</p>
+
+      <h3>How do I keep my progress when I create an account?</h3>
+      <p>You can start as a guest and link email, Google or Apple later in Profile. Linking keeps your existing guest account’s vocabulary and progress.</p>
+
+      <h3>Why can I only open a limited number of videos/readings per week?</h3>
+      <p>The free plan includes weekly limits for new editorial videos and readings. Replaying a video or reopening a reading you already opened is free, and personal imported texts do not count toward editorial reading limits.</p>
+
+      <h3>How do vocabulary reviews work?</h3>
+      <p>Saved words appear in Practice → Review. You reveal the answer and choose Forgot or Remembered; Cadence uses spaced repetition (FSRS) to schedule the next review. If you are offline, answers are kept on the device and retried when you reconnect.</p>
+
+      <h3>A transcript, video or article import failed</h3>
+      <p>Check your connection and try again. For article imports, some websites block automated fetching; you can paste the text directly in the import screen as a fallback. Videos need an available English transcript.</p>
+
+      <h3>How do I report a bug or request a feature?</h3>
+      <p>Email <a href="mailto:renan.auer@gmail.com">renan.auer@gmail.com</a> with a short description and, if possible, a screenshot.</p>
+
+      <h2>Legal</h2>
+      <p>Read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
+
+      <div class="card muted">
+        <h2>Português</h2>
+        <p>Suporte por email: <a href="mailto:renan.auer@gmail.com">renan.auer@gmail.com</a>. Para excluir a conta, acesse <strong>Perfil → Excluir conta</strong>. Se você começou como convidado, pode criar/vincular uma conta depois em Perfil para manter seu vocabulário e progresso.</p>
+      </div>
+    </main>
+    <footer>
+      <span>© 2026 Cadence · Operated by Renan Auer</span>
+      <span><a href="mailto:renan.auer@gmail.com">renan.auer@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
